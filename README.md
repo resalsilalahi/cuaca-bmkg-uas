@@ -10,7 +10,7 @@ Aplikasi prakiraan cuaca tingkat kelurahan/desa berbasis data terbuka BMKG, dibu
 
 ## Deskripsi singkat
 
-Banyak aplikasi cuaca hanya menampilkan prakiraan untuk tingkat kota atau kabupaten, padahal kondisi cuaca dapat berbeda antarwilayah. Cuaca Bmkg menampilkan prakiraan untuk setiap kelurahan atau desa menggunakan data terbuka BMKG. Pengguna dapat melihat cuaca saat ini, prakiraan 24 jam, prakiraan 3 hari, dan saran aktivitas, serta berpindah antarlokasi.
+Banyak aplikasi cuaca hanya menampilkan prakiraan untuk tingkat kota atau kabupaten, padahal kondisi cuaca dapat berbeda antarwilayah. Cuaca BMKG menampilkan prakiraan untuk setiap kelurahan atau desa menggunakan data terbuka BMKG. Pengguna dapat melihat cuaca saat ini, prakiraan 24 jam, prakiraan 3 hari, dan saran aktivitas, serta berpindah antarlokasi.
 
 ## Fitur utama
 
