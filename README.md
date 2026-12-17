@@ -75,7 +75,7 @@ test/
 Prasyarat: Flutter SDK dengan Dart 3.3 atau lebih baru, serta emulator Android atau perangkat fisik.
 
 ```bash
-git clone https://github.com/<username>/<nama-repositori>.git
+git clone https://github.com/resalsilalahi/cuaca-bmkg-uas.git
 cd <nama-repositori>
 flutter pub get
 flutter run
